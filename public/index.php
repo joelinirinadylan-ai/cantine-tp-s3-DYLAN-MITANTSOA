@@ -22,6 +22,21 @@ Flight::route('GET /', function () {
     ]);
 });
 
+Flight::route('POST /annuler/@id', function () {
+    $pdo = Database::connexion();
+    $stmt = $pdo->prepare('UPDATE reservations SET reservations.status = :status WHERE id = :id'); $stmt->execute([':status' => 'annulee', ':id' => $id]); 
+    echo $stmt;
+    
+    // Flight::render('accueil', [
+    //     'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
+    //     'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
+    //     'message' => $message,        // texte affiché en haut de page
+    //     'type' => $type,       // 'succes' ou 'erreur'
+    //     'saisie' => [],           // valeurs à remettre dans le formulaire
+    //     'dateJour' => '2026-03-02',
+    // ]);
+});
+
 // Vos routes sont à ajouter ici, avant Flight::start() (voir ENONCE.md).
 Flight::route('POST /reserver', function () {
     $pdo = Database::connexion();
