@@ -72,10 +72,10 @@ $dateJour = $dateJour ?? '2026-03-02';
             <input type="text" name="couverts" value="<?= $e($saisie['couverts'] ?? '') ?>">
         </label>
         <label>Premier jour (AAAA-MM-JJ)
-            <input type="text" name="date_debut" value="<?= $e($saisie['date_debut'] ?? '') ?>" placeholder="2026-04-10">
+            <input type="text" name="date_debut" value="<?= $e($saisie['date_debut'] ?? '2026-04-10') ?>" placeholder="2026-04-10">
         </label>
         <label>Dernier jour (AAAA-MM-JJ)
-            <input type="text" name="date_fin" value="<?= $e($saisie['date_fin'] ?? '') ?>" placeholder="2026-04-10">
+            <input type="text" name="date_fin" value="<?= $e($saisie['date_fin'] ?? '2026-04-10') ?>" placeholder="2026-04-10">
         </label>
         <label>Date du jour (paramètre de test)
             <input type="text" name="date_jour" value="<?= $e($dateJour) ?>">
