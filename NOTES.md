@@ -4,12 +4,12 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | RANAIVOMAMPIANINA Mitantsoa | ETU004635 | mitantsoaharison-ship-it |
+| Étudiant B | JOELINIRINA Dylan | ETU004870 | joelinirinadylan-ai |
 
 Adresse du dépôt public : 
 
----
+https://github.com/joelinirinadylan-ai/cantine-tp-s3-DYLAN-MITANTSOA.git
 
 ## Aide-mémoire
 
@@ -88,9 +88,9 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1. C'est plus flexible pour de futur modification (sauvegarde de l'heure) 
+2. Dans le code, on a applique cette regle au niveau de la requete sql.Dans le cas contraire, Mme Hanta verait une erreur R4 sur les nombres de couverts alors qu'elles etaient annulee; 
+3. Car chaque regle a un degre d'importance. Par exemple mal ecrire le nom du client ne vaut pas une erreur au niveau de la date, d'ou R4 est mis en avant. 
 
 ### Niveau 2
 
